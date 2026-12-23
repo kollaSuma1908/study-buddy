@@ -1,0 +1,9 @@
+google-adk[a2a,mcp]
+mcp
+a2a-sdk
+langgraph
+langchain-google-genai
+httpx
+python-dotenv
+uvicorn
+dotenv
